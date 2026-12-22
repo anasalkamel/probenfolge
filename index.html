@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProbenFolge</title>
+<meta name="description" content="Findet die Reihenfolge von Szenen oder Stücken, bei der alle zusammen am wenigsten warten.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b class="brand">ProbenFolge</b><button type="button" class="link" id="lang"></button></header>
+<main>
+  <section class="intro"><h1 data-t="h1"></h1><p data-t="lead"></p></section>
+  <div class="work">
+    <form id="form" autocomplete="off">
+      <label for="pieces"><b data-t="pieces"></b></label><p class="hint" id="d1" data-t="piecesD"></p>
+      <textarea id="pieces" rows="9" spellcheck="false" aria-describedby="d1"></textarea>
+      <div class="row"><button type="button" class="link" id="demo" data-t="demo"></button><button type="button" class="link" id="clear" data-t="clear"></button></div>
+      <div class="pair">
+        <label><span data-t="start"></span><input id="start" value="18:00" inputmode="numeric"></label><span></span>
+        <label><span data-t="after"></span><input id="after" inputmode="numeric"></label><label><span data-t="len"></span><input id="len" inputmode="numeric"></label>
+        <label><span data-t="first"></span><select id="first"></select></label><label><span data-t="last"></span><select id="last"></select></label>
+      </div>
+      <label for="times"><b data-t="times"></b></label><p class="hint" id="d2" data-t="timesD"></p>
+      <textarea id="times" rows="3" spellcheck="false" aria-describedby="d2"></textarea>
+      <button class="btn" id="go" data-t="go"></button>
+    </form>
+    <section id="result" aria-live="polite"></section>
+  </div>
+  <section class="facts"><h2 data-t="factsH"></h2><ul id="facts"></ul></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

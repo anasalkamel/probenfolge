@@ -1,0 +1,11 @@
+{
+  "name": "probenfolge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds the order of scenes or pieces in one rehearsal with the least waiting.",
+  "scripts": {
+    "build": "node build_single.mjs",
+    "test": "node test/unit.cjs",
+    "test:browser": "node test/browser.mjs test"
+  }
+}
